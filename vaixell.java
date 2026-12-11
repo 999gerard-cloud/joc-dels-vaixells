@@ -4,6 +4,7 @@ public class vaixell {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
         System.out.println("=== JOC DELS VAIXELLS ===");
+        System.out.println("Encerta les coordenades (A-D i 1-4)!");git add vaixell.java
         char[][] taulell = new char[4][4];
         char[] lletres = {'A', 'B', 'C', 'D'};
 
